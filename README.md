@@ -13,7 +13,7 @@ I am a final-year student of **Geomatics Engineering at Istanbul Technical Unive
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://diyargt94.github.io/p/2026-12-ayazaga-digital-twin/"><img src="assets/work-campus-twin.jpg" alt="The campus model with its control points"></a><br><b>Digital twin of a campus</b><br>Graduation thesis of a two-student team: how far photogrammetry can serve as the geometric core. <a href="https://diyargt94.github.io/apps/ayazaga/">Walk through it</a>.</td>
+<td width="33%" valign="top"><a href="https://diyargt94.github.io/p/2026-12-ayazaga-digital-twin/"><img src="assets/work-campus-twin.jpg" alt="The campus model with its control points"></a><br><b>Digital twin of a campus</b><br>Graduation thesis of a two-student team: how far photogrammetry can serve as the geometric core. <a href="https://diyargt94.github.io/p/2026-12-ayazaga-digital-twin/#report">Read the report</a> or <a href="https://diyargt94.github.io/apps/ayazaga/">walk through it</a>.</td>
 <td width="33%" valign="top"><a href="https://diyargt94.github.io/p/2026-06-geomatics-project-20/"><img src="assets/work-control-network.jpg" alt="Static GNSS baselines on an orthophoto"></a><br><b>A C3-order control network</b><br>Team project that I led: monuments, static GNSS, adjustment, geoid and datum transformation.</td>
 <td width="33%" valign="top"><a href="https://diyargt94.github.io/p/2026-12-ankara-urban-growth-walk-access/"><img src="assets/work-ankara.jpg" alt="New built-up land in western Ankara, coloured by walking time"></a><br><b>Can new neighbourhoods walk to transit?</b><br>Course team project: ten years of Landsat and the streets of western Ankara, in one automated run.</td>
 </tr>
