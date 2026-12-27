@@ -24,15 +24,20 @@ I am a final-year student of **Geomatics Engineering at Istanbul Technical Unive
 </tr>
 </table>
 
+### In development: Geodazi, GNSS and RTK software of my own
+
+<a href="https://diyargt94.github.io/p/2026-12-rtk-gnss/"><img src="assets/work-geodazi.jpg" width="100%" alt="The start page of Geodazi: a base, a tractor and a drone under the satellites above Istanbul"></a>
+
+It turns a receiver's raw file into a coordinate, a network and a line in a field, in the browser. Twenty-four hours at the ISTA reference station land 0.9 mm from CSRS-PPP horizontally and 4.3 mm in height. One day it is to [guide a tractor](https://diyargt94.github.io/p/2026-12-gis-rtk-tractor/). **[Open it](https://diyargt94.github.io/apps/rtk/)** · **[How good is it?](https://diyargt94.github.io/p/2026-12-rtk-gnss/)** · **[Code and tests](https://github.com/DiyarGT94/gt94-rtk)**
+
 ### Code
 
 | Repository | What it does | |
 |---|---|---|
+| [gt94-rtk](https://github.com/DiyarGT94/gt94-rtk) | Geodazi: static points, RTK and network adjustment, checked against CSRS-PPP, AUSPOS and PROJ | [![Tests](https://github.com/DiyarGT94/gt94-rtk/actions/workflows/tests.yml/badge.svg)](https://github.com/DiyarGT94/gt94-rtk/actions/workflows/tests.yml) |
 | [ankara-urban-growth-walk-access](https://github.com/DiyarGT94/ankara-urban-growth-walk-access) | From the first satellite scene to the finished maps with one command; a small demo runs offline in seconds | [![Tests](https://github.com/DiyarGT94/ankara-urban-growth-walk-access/actions/workflows/tests.yml/badge.svg)](https://github.com/DiyarGT94/ankara-urban-growth-walk-access/actions/workflows/tests.yml) |
 | [hamle](https://github.com/DiyarGT94/hamle) | Chess coach: reads a game, judges every move with Stockfish and explains it in Turkish or English | [![Tests](https://github.com/DiyarGT94/hamle/actions/workflows/tests.yml/badge.svg)](https://github.com/DiyarGT94/hamle/actions/workflows/tests.yml) |
 | [geomatics-coursework](https://github.com/DiyarGT94/geomatics-coursework) | Tachymetry, link traverse, ellipsoidal coordinates, numerical methods, PostGIS; checked against PROJ and worked examples | [![Tests](https://github.com/DiyarGT94/geomatics-coursework/actions/workflows/tests.yml/badge.svg)](https://github.com/DiyarGT94/geomatics-coursework/actions/workflows/tests.yml) |
 | [diyargt94.github.io](https://github.com/DiyarGT94/diyargt94.github.io) | The portfolio itself: static pages that open PDF, Excel, CAD drawings, GeoTIFF and 3D models in the browser | [![Site](https://github.com/DiyarGT94/diyargt94.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/DiyarGT94/diyargt94.github.io/actions/workflows/deploy.yml) |
-
-In development: [RTK and GNSS software of my own](https://diyargt94.github.io/p/2026-12-rtk-gnss/) with its NTRIP client, for [guiding a tractor along planned lines](https://diyargt94.github.io/p/2026-12-gis-rtk-tractor/).
 
 <sub>The site and the repositories were built with the help of Claude, Anthropic's AI model, from my own files, notes and decisions.</sub>
